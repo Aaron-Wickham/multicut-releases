@@ -1,14 +1,15 @@
 {
-  "version": "0.1.504",
-  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v0.1.504/MultiCut-0.1.504-arm64.dmg",
-  "notes": "What's New, Check for Updates and Open Project open on the window you chose them from, such as Settings.; Every edit is checked for slivers, bad or frozen frames, unsynced footage and soft zooms; anything left is listed in Export with a jump to it.; The stem model is no longer inside the installer: ",
-  "size": 418364179,
-  "sha256": "f840917efce67e7feffd0c68345de1e2e4e14d7c8e2d106cb297eb3f7e70109f",
+  "version": "0.1.506",
+  "url": "https://github.com/Aaron-Wickham/multicut-releases/releases/download/v0.1.506/MultiCut-0.1.506-arm64.dmg",
+  "notes": "Export's buttons stay in view at every window size, and its result is shorter and easier to read.; Clip tiles always show which drop they are, even under a long song title.; Long song, camera and project names no longer get cut off or overlap other text in Drops, Clips, Motion, Cuts and the timeline",
+  "size": 418345699,
+  "sha256": "2018e22b1c4f0dd8b1596d3fd5a754fdd4607c27c6c3a82315ab22a2a02b3562",
   "items": [
-    "What's New, Check for Updates and Open Project open on the window you chose them from, such as Settings.",
-    "Every edit is checked for slivers, bad or frozen frames, unsynced footage and soft zooms; anything left is listed in Export with a jump to it.",
-    "The stem model is no longer inside the installer: MultiCut downloads it once, the first time you analyse a set (about 84 MB).",
-    "Learning from your drop answers keeps itself up to date; Settings shows how many answers it uses.",
-    "The same camera never jumps: back-to-back shots on one camera become one long shot, and punch-ins are gone."
+    "Export's buttons stay in view at every window size, and its result is shorter and easier to read.",
+    "Clip tiles always show which drop they are, even under a long song title.",
+    "Long song, camera and project names no longer get cut off or overlap other text in Drops, Clips, Motion, Cuts and the timeline.",
+    "The keyboard shortcut sheet lines up in one column and opens at the top.",
+    "Renaming a camera and editing the tracklist give you room to see what you type.",
+    "When the engine can't be reached, every screen says so in plain words."
   ]
 }
